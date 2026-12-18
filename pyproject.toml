@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fewshot-picker"
+version = "0.1.0"
+description = "Pick relevant and diverse few-shot examples for LLM prompts (TF-IDF + MMR, token budget, offline)"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Sri Ruthuhasa Komma"}]
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+fewshot-picker = "fewshot_picker.cli:main"
+
+[tool.setuptools]
+packages = ["fewshot_picker"]

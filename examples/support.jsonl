@@ -1,0 +1,8 @@
+{"input": "I was charged twice for my monthly subscription", "output": "billing", "label": "billing"}
+{"input": "Refund the duplicate charge on my card", "output": "billing", "label": "billing"}
+{"input": "My card was charged twice this month, please refund one", "output": "billing", "label": "billing"}
+{"input": "The app crashes when I upload a photo", "output": "bug", "label": "bug"}
+{"input": "Upload button does nothing on Android", "output": "bug", "label": "bug"}
+{"input": "How do I change my subscription plan?", "output": "account", "label": "account"}
+{"input": "I cannot log in after resetting my password", "output": "account", "label": "account"}
+{"input": "Please add dark mode to the dashboard", "output": "feature_request", "label": "feature_request"}
